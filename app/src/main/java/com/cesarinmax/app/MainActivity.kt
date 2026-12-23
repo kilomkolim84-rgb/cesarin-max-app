@@ -238,7 +238,7 @@ class MainActivity : ComponentActivity() {
                 }
             }
 
-            loadUrl("https://172.16.1.1/login.html")
+            loadUrl("https://172.16.1.1/splash.html")
         }
 
         setContentView(
