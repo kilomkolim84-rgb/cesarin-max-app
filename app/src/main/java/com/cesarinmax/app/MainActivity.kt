@@ -133,11 +133,15 @@ class MainActivity : ComponentActivity() {
     }
 
     private fun debeAbrirEnExterno(url: String?): Boolean {
-        if (url == null) return false
-        return url.startsWith("fb://") ||
-               url.contains("facebook.com") ||
-               url.contains("web.facebook.com")
-    }
+    if (url == null) return false
+    return url.startsWith("fb://") ||
+           url.contains("facebook.com") ||
+           url.contains("web.facebook.com")
+    // 👇 AQUÍ AGREGAS LAS 2 LÍNEAS DE ABAJO 👇
+           || url.startsWith("whatsapp://")
+           || url.contains("wa.me")
+    // 👆 HASTA AQUÍ, LISTO 👆
+}
 
     private fun abrirEnNavegador(url: String) {
         try {
